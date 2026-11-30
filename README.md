@@ -1,6 +1,22 @@
 # Escape Calaverita
 
-Juego 2D inspirado en la mecánica de Flappy Bird, ambientado en Día de Muertos.
+**Escape Calaverita** es un juego 2D de vuelo y precisión inspirado en la mecánica de *Flappy Bird* y ambientado en el Día de Muertos. El jugador guía una calaverita entre lápidas, altares y columnas mientras intenta superar su récord.
+
+![La calaverita Mariachi vuela entre las columnas de una catedral de las ánimas](.docs/00-overview/capturas/vuelo-catedral.png)
+
+## Calaveritas y escenarios
+
+El selector permite elegir entre distintas calaveritas antes de jugar. Cada partida combina la apariencia elegida con uno de los escenarios disponibles, desde ruinas aztecas iluminadas por una luna verde hasta cementerios cubiertos de nieve.
+
+| Selector de calaveritas | Ruinas del templo azteca |
+| --- | --- |
+| ![La calaverita Nocturna dentro del selector de apariencias](.docs/00-overview/capturas/selector-calaveritas.png) | ![La calaverita Azteca atraviesa las columnas de un templo en ruinas](.docs/00-overview/capturas/ruinas-templo-azteca.png) |
+
+Las estructuras cambian de estilo sin alterar la mecánica central. Los huecos exigen controlar la altura de la calaverita con impulsos breves y se vuelven más difíciles conforme aumenta la velocidad.
+
+| Cementerio congelado | Arena de lucha libre |
+| --- | --- |
+| ![La calaverita de Hielo vuela sobre un cementerio nevado](.docs/00-overview/capturas/cementerio-congelado.png) | ![La calaverita Luchadora cruza una arena abandonada](.docs/00-overview/capturas/arena-lucha-libre.png) |
 
 ## Requisitos
 
